@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Nipun Kumar | Portfolio</title>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="bg-circle one"></div>
+  <div class="bg-circle two"></div>
+
+  <!-- NAVBAR -->
+  <nav>
+    <ul>
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero">
+    <h1>Nipun Kumar</h1>
+    <h3>Data Analyst | Web Developer | MCA Student</h3>
+    <p>Building data-driven solutions & clean user interfaces</p>
+
+    <div class="buttons">
+      <a href="#projects" class="btn">View Projects</a>
+      <a href="resume.pdf" class="btn outline" download>Download Resume</a>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>
+     I am an MCA student and a data-technology enthusiast with skills in Python, SQL, Power BI, and front-end web development. I enjoy transforming raw data into meaningful insights and building clean, user-friendly digital interfaces. I have hands-on experience in machine learning projects, data analytics, and UI development through academic work and internships. I am a quick learner, analytical thinker, and passionate about solving real-world problems using technology. I continuously work on improving my technical and creative skills to deliver efficient and impactful solutions.
+    </p>
+  </section>
+
+  <!-- SKILLS -->
+    <section id="skills">
+  <h2>&lt;/&gt; Skills</h2>
+
+
+  <div class="tabs">
+    <button class="tab-btn active" onclick="showTab('lang')">Languages</button>
+    <button class="tab-btn" onclick="showTab('libs')">Libraries</button>
+    <button class="tab-btn" onclick="showTab('tools')">Tools</button>
+    <button class="tab-btn" onclick="showTab('db')">Database</button>
+  </div>
+
+  <div class="tab-content active" id="lang">
+    Python, Java, C++, SQL
+  </div>
+
+  <div class="tab-content" id="libs">
+    Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn
+  </div>
+
+  <div class="tab-content" id="tools">
+    Git, GitHub, Android Studio, SDLC
+  </div>
+
+  <div class="tab-content" id="db">
+    MySQL
+  </div>
+
+</section>
+
+
+</section>
+
+<section id="education">
+  <h2><i class="fa-solid fa-graduation-cap"></i> Education</h2>
+  <!--h2>Education</h2-->
+
+  <div class="grid">
+
+    <div class="card">
+      <h3>Master of Computer Applications (MCA)</h3>
+      <p>Amity University</p>
+      <p><b>CGPA:</b> 7.34</p>
+      <p>2023 – 2025</p>
+    </div>
+
+    <div class="card">
+      <h3>Bachelor of Computer Applications (BCA)</h3>
+      <p>Asian Business School</p>
+      <p><b>Percentage:</b> 62%</p>
+      <p>2018 – 2021</p>
+    </div>
+
+  </div>
+</section>
+
+
+  <!-- PROJECTS -->
+    <h2><i class="fa-solid fa-diagram-project"></i> Projects</h2>
+    <section id="projects"-->
+     <!--h2>&lt;/&gt; Projects</h2-->
+    <div class="grid">
+
+      <div class="card">
+        <h3>Credit Card Fraud Detection</h3>
+        <p>
+          Machine learning pipeline using Scikit-learn with
+          data visualization and 94% precision on fraud detection.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Zomato Recommendation System</h3>
+        <p>
+          Analyzed food datasets and built similarity-based
+          recommendation engine for better user suggestions.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>Public Data Web Scraping</h3>
+        <p>
+          Scraped datasets from data.gov and Google Public Data,
+          structured using MySQL improving query speed by 40%.
+        </p>
+      </div>
+
+      <div class="card">
+        <h3>GCALC – Android Calculator</h3>
+        <p>
+          Scientific calculator built using Java & Android Studio
+          following SDLC principles with optimized performance.
+        </p>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- EXPERIENCE -->
+  <section>
+    <h2>Experience</h2>
+    <div class="card">
+      <h3>Front-End Developer Intern – Web Threaders</h3>
+      <p>
+        Built 6+ dynamic landing pages.
+        Reduced page load time by 32%.
+        Improved navigation efficiency.
+        Collaborated in code reviews.
+        Performed testing across deployments.
+      </p>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="socials">
+      <a href="mailto:nipunkr2000@gmail.com"><i class="fa-solid fa-envelope"></i></a>
+      <a href="https://www.linkedin.com/in/nipun-kumar-5711ab1aa/" target="_blank"><i class="fa-brands fa-linkedin"></i></a>
+      <a href="https://github.com" target="_blank"><i class="fa-brands fa-github"></i></a>
+    </div>
+  </section>
+
+  <footer>
+    <p>© 2026 Nipun Kumar. All Rights Reserved.</p>
+  </footer>
+
+<script>
+function showTab(id) {
+  document.querySelectorAll('.tab-content').forEach(el => el.classList.remove('active'));
+  document.querySelectorAll('.tab-btn').forEach(el => el.classList.remove('active'));
+
+  document.getElementById(id).classList.add('active');
+  event.target.classList.add('active');
+}
+</script>
+
+
+</body>
+</html>
+
